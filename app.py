@@ -416,7 +416,7 @@ if uploaded_file is not None:
         st.dataframe(attributes_df, use_container_width=True, hide_index=True)
         
         # Call LLM helper
-        with st.spinner("Analyzing dataset anomalies and generating recommendations with OpenAI GPT..."):
+        with st.spinner("Anomalies scanning & OpenAI GPT recommendation generation in progress..."):
             attributes_text = attributes_df.to_string(index=False)
             ai_suggestions = get_openai_suggestions(errors_text, preview_text, attributes_text)
             
